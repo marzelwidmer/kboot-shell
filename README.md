@@ -16,7 +16,7 @@ sdk use java 21.0.2-graalce
 cp target/kboot-shell bin/
 ```
 
-```bash
+h``bash
 ./bin/kboot-shell
 ```
 
